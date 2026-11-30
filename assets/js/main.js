@@ -147,6 +147,7 @@ if (!hasGSAP || RM) {
 } else {
   gsap.registerPlugin(ScrollTrigger);
   document.body.classList.add('is-loading');
+  nav.classList.add('is-pre');
   // preloader
   const tl = gsap.timeline();
   const cnt = { v: 0 };
@@ -157,7 +158,7 @@ if (!hasGSAP || RM) {
     .to('.loader__inner', { opacity: 0, y: -20, duration: .5, ease: 'power2.in' }, '+=.15')
     .to('.loader', { clipPath: 'inset(0 0 100% 0)', duration: 1.1, ease: 'expo.inOut', onStart: intro, onComplete: () => $('.loader').remove() })
     .from('.hero__slide.is-active', { scale: 1.25, duration: 2.2, ease: 'expo.out' }, '<')
-    .from('.nav', { yPercent: -100, opacity: 0, duration: 1, ease: 'expo.out' }, '<.35')
+    .call(() => nav.classList.remove('is-pre'), null, '<.35')
     .from('.hero__title .line > span', { yPercent: 110, duration: 1.2, stagger: .12, ease: 'expo.out' }, '<.1')
     .from('.hero .reveal-up', { y: 30, opacity: 0, duration: 1, stagger: .1, ease: 'expo.out' }, '<.25')
     .from('.hero__pager, .hero__cue', { opacity: 0, duration: 1 }, '<.2');

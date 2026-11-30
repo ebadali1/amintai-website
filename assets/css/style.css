@@ -79,9 +79,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:80;pointer-events:none}.progress i{display:block;height:100%;background:var(--gold);transform:scaleX(0);transform-origin:left}
 
 /* nav */
-.nav{position:fixed;top:0;left:0;right:0;z-index:70;height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 max(4vw,20px);transition:transform .6s var(--ease),background .5s,height .5s var(--ease),border-color .5s;border-bottom:1px solid transparent}
+.nav{position:fixed;top:0;left:0;right:0;z-index:70;height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 max(4vw,20px);transition:transform .9s var(--ease),opacity .9s,background .5s,height .5s var(--ease),border-color .5s;border-bottom:1px solid transparent}
 .nav.is-solid{background:rgba(10,11,13,.62);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);border-color:rgba(250,248,245,.08);height:76px}
-.nav.is-hidden{transform:translateY(-100%)}
+.nav.is-hidden,.nav.is-pre{transform:translateY(-100%)}.nav.is-pre{opacity:0}
+.nav{opacity:1}
 .nav__logo img{height:56px;width:auto}
 .nav__links{display:flex;gap:40px}
 .nav__links a{position:relative;font:500 14px/1 var(--sans);color:var(--ivory);padding:8px 0}
@@ -118,7 +119,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hero__foot{position:absolute;left:var(--pad);right:var(--pad);bottom:44px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
 .hero__facts{display:flex;flex-wrap:wrap;gap:12px 28px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--sand-2)}
 .hero__facts li{display:flex;align-items:center;gap:28px}.hero__facts li+li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold);margin-left:-28px;margin-right:0;position:relative;left:-12px}
-.hero__pager{display:grid;gap:10px;min-width:260px}
+.hero__pager{display:grid;gap:10px;min-width:260px;margin-right:84px}
 .hero__count{font:600 11px/1 var(--sans);letter-spacing:.2em;color:var(--ivory)}.hero__count b{color:var(--gold)}
 .hero__bars{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .hero__bars i{height:2px;background:rgba(250,248,245,.22);position:relative;overflow:hidden}
