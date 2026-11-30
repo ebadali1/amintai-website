@@ -180,7 +180,7 @@ if (!hasGSAP || RM) {
   // heritage
   gsap.to('.heritage__wm', { xPercent: -22, ease: 'none', scrollTrigger: { trigger: '.heritage', start: 'top bottom', end: 'bottom top', scrub: true } });
   gsap.fromTo('.year-img', { backgroundPosition: '50% 0%' }, { backgroundPosition: '50% 100%', ease: 'none', scrollTrigger: { trigger: '.year-img', start: 'top bottom', end: 'bottom top', scrub: true } });
-  gsap.from('.year-img', { clipPath: 'inset(0 100% 0 0)', duration: 1.6, ease: 'expo.inOut', scrollTrigger: { trigger: '.year-img', start: 'top 80%' } });
+  gsap.from('.year-img', { clipPath: 'inset(0 100% 0 0)', duration: 1.6, ease: 'expo.inOut', clearProps: 'clipPath', scrollTrigger: { trigger: '.year-img', start: 'top 80%' } });
   $$('.count').forEach(c => { const o = { v: 0 }; gsap.to(o, { v: +c.dataset.to, duration: 2, ease: 'power3.out', scrollTrigger: { trigger: c, start: 'top 88%' }, onUpdate: () => c.textContent = Math.round(o.v) }); });
   gsap.from('.stat', { y: 40, opacity: 0, duration: 1, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: '.stats', start: 'top 85%' } });
 

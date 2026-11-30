@@ -143,7 +143,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .heritage{position:relative;padding:clamp(100px,12vw,170px) 0 clamp(80px,9vw,130px);overflow:hidden}
 .heritage__wm{position:absolute;top:60px;left:0;white-space:nowrap;font:700 clamp(160px,22vw,340px)/1 var(--serif);color:var(--sand);opacity:.45;pointer-events:none;will-change:transform}
 .heritage__row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(40px,7vw,110px);align-items:center}
-.year-img{font:700 clamp(130px,18vw,270px)/.9 var(--serif);letter-spacing:-.04em;background:url(../img/roshan-city-hero.jpg) center 30%/cover;-webkit-background-clip:text;background-clip:text;color:transparent;will-change:background-position}
+.year-img{display:inline-block;font:400 clamp(120px,15.5vw,250px)/.92 var(--serif);letter-spacing:-.035em;padding:0 .04em .04em 0;background:url(../img/roshan-city-hero.jpg) center 30%/cover;-webkit-background-clip:text;background-clip:text;color:transparent;will-change:background-position}
 .est{display:flex;align-items:center;gap:16px;margin:22px 0 0;font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep)}
 .est i{width:48px;height:1px;background:var(--gold)}
 .heritage__story .lead{margin:28px 0 14px}
